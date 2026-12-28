@@ -10,6 +10,12 @@ This repository is a showcase and discovery hub. It is not intended to duplicate
 
 ## Featured challenge
 
+### Valentine's Day Robot — Robots for Love 💘
+
+[Build a Valentine's Day robot with RDK and share the love.](Robots-for-Love/README.md) Registration opens **January 1, 2027**, submissions close **January 25, 2027**, and the Final Show & Tell takes place **January 28, 2027**. Deliver flowers, share sweet messages, offer a virtual hug, or simply make someone smile—with a robot that moves.
+
+Keep your project in your own GitHub repository and prepare a **30-second demo video**. No pull request to this hub is required for Robots for Love. See the [activity page](Robots-for-Love/README.md) for participation details.
+
 ### Christmas Robot — Xmas Robots 🎄
 
 [Merry Bots-mas! Build a Christmas robot with RDK.](Christmas-Robot/README.md) Registration opens **November 9, 2026**, submissions close **December 20**, and the Final Show & Tell takes place **December 23**. Include a Christmas element and make your robot move.
@@ -30,6 +36,7 @@ Explore the [Pumpkin Robot Challenge](Pumpkin-Robot-Challenge/README.md): campai
 
 | Challenge | Theme | Status |
 | --- | --- | --- |
+| [Valentine's Day Robot — Robots for Love](Robots-for-Love/README.md) | **Build a Valentine's Day robot with RDK. Make it move.** | Registration opens January 1, 2027 |
 | [Christmas Robot — Xmas Robots](Christmas-Robot/README.md) | **Build a Christmas robot with RDK. Make it move.** | Registration opens November 9, 2026 |
 | [Pumpkin Robot Challenge](Pumpkin-Robot-Challenge/README.md) | **Hack a Pumpkin. Make it move.** | Preparing |
 
@@ -38,7 +45,7 @@ Explore the [Pumpkin Robot Challenge](Pumpkin-Robot-Challenge/README.md): campai
 1. Pick a challenge and review its requirements.
 2. Build and document the project in your own GitHub repository.
 3. Publish a demo video that clearly shows the result.
-4. Follow the submission instructions for your chosen challenge: **Xmas Robots** requires your own repository and a 30-second demo video, with no pull request to this hub required; **Pumpkin Robot Challenge** uses a project-profile pull request.
+4. Follow the submission instructions for your chosen challenge: **Robots for Love** and **Xmas Robots** require your own repository and a 30-second demo video, with no pull request to this hub required; **Pumpkin Robot Challenge** uses a project-profile pull request.
 5. This hub aggregates and showcases community projects according to each challenge's process.
 
 Participant source code is never merged into this repository. Each creator keeps ownership and maintenance of their own project repository.

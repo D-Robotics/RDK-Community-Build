@@ -12,7 +12,7 @@ This repository is a showcase and discovery hub. It is not intended to duplicate
 
 ### Valentine's Day Robot — Robots for Love 💘
 
-[Build a Valentine's Day robot with RDK and share the love.](Robots-for-Love/README.md) Registration opens **January 1, 2027**, submissions close **January 25, 2027**, and the showcase runs **January 28–February 4, 2027**. Deliver flowers, share sweet messages, offer a virtual hug, or simply make someone smile—with a robot that moves.
+[Build a Valentine's Day robot with RDK and share the love.](Robots-for-Love/README.md) Registration opens **January 1, 2027**, submissions close **January 25, 2027**, and the showcase will take place on one day between **January 28 and February 4, 2027** (exact date to be announced). Deliver flowers, share sweet messages, offer a virtual hug, or simply make someone smile—with a robot that moves.
 
 Keep your project in your own GitHub repository and prepare a **30-second demo video**. No pull request to this hub is required for Robots for Love. See the [activity page](Robots-for-Love/README.md) for participation details.
 

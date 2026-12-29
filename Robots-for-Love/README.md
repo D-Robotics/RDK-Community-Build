@@ -21,7 +21,7 @@ Robots for Love is a Valentine's Day-themed open developer campaign by D-Robotic
 | **January 1, 2027** | Campaign launch and registration opens |
 | **January 1–25, 2027** | Hack period |
 | **January 25, 2027** | Submission deadline |
-| **January 28, 2027** | Final Show & Tell |
+| **January 28–February 4, 2027** | Showcase and Final Show & Tell |
 
 ## What to build
 
@@ -39,7 +39,7 @@ Need an idea? Create a robot that delivers flowers, shares sweet messages, offer
 3. Create a thread for your project titled **`Robots for Love-xx/xx/xx(date)-name`**.
 4. Build your Valentine's Day robot and share work in progress with the community.
 5. Prepare your project repository and a 30-second demo video by January 25, 2027.
-6. Join the Final Show & Tell on January 28, 2027.
+6. Join the showcase and Final Show & Tell from January 28 to February 4, 2027.
 
 ## What to submit
 
